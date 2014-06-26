@@ -29,6 +29,7 @@ A BB tag which defines how tags are generated into HTML.
 **_constructor(tagName, insertLineBreaks, suppressLineBreaks, noNesting, markupGenerator)_**
 <br>
 Parameters description:
+* tagName: The name of the tag
 * insertLineBreaks: Indicates if the tag inserts line breaks (\n -> `<br>`) in the content.
 * suppressLineBreaks: Suppresses line breaks for any nested tag.
 * noNesting: If the tags doesn't support nested tags.
