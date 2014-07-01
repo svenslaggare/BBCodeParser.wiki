@@ -81,12 +81,13 @@ Represents a token.
 
 **Methods**
 <br>
-_**constructor(content, tokenType, tagAttributes)**_
+_**constructor(tokenType, content, tagAttributes, tagStr)**_
 <br>
 Parameter description:
 * content: The text content for the token (if text token).
 * tokenType: The type of the token (Text, StartTag, EndTag).
 * tagAttributes: The attributes for the tag (if start tag).
+* tagStr: The string representation of the tag (if start tag).
 
 **_equals(token)_**
 <br>
