@@ -7,11 +7,11 @@ _**constructor(bbTags)**_
 <br>
 Creates a new BBCode parser using the given tags.
 
-**_parseString(content)_**
+**_parseString(content, stripTags)_**
 <br>
-Parses the given string and returns it as HTML.
+Parses the given string and returns it as HTML. If _stripTags_ is true, the tags are simply stripped from the string. Defaults to false.
 
-**_treeToHtml(subTrees, insertLineBreaks)_**
+**_treeToHtml(subTrees, insertLineBreaks, stripTags)_**
 <br>
 Converts the given sub trees into HTML.
 
